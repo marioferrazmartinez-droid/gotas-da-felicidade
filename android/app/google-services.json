@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "602203749423",
+    "project_id": "gotasdafelicidade-590ee",
+    "storage_bucket": "gotasdafelicidade-590ee.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:602203749423:android:e829a00ca7a370cbd59ada",
+        "android_client_info": {
+          "package_name": "com.example.gotas_da_felicidade"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCZne3WmDVrDQ2_8k6BDtqyH4_gCPklI2U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
